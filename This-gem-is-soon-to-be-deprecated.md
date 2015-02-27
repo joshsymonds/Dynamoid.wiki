@@ -8,7 +8,7 @@ Here are the reasons:
 
 _People should better use [**Ruby AWS SDK v2**](https://github.com/aws/aws-sdk-ruby) directly._
 
-Instead of people figuring out the above issues after ending up using this gem, developers should...
+Either people will figure out the above issues after ending up using this gem, or developers should...
 
 1. move the dynamoid to AWS SDK v2.
 1. Resolve the issues: https://github.com/Veraticus/Dynamoid/issues
